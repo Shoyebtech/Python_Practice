@@ -1,16 +1,16 @@
-# name = "shoyeb"
-# age = 20
+name = "shoyeb"
+age = 20
 
-# print(name)
-# print(age)
+print(name)
+print(age)
 
-# print(type(name))
-# print(type(age))
+print(type(name))
+print(type(age))
 
-# cgpa = 8.5
-# Student = True
+cgpa = 8.5
+Student = True
 
-# print(type(Student))
+print(type(Student))
 
 #Taking input from user
 
